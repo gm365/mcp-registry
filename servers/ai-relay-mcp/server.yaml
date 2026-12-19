@@ -1,0 +1,17 @@
+name: ai-relay-mcp
+image: mcp/ai-relay-mcp
+type: server
+meta:
+  category: ai
+  tags:
+    - ai-relay
+    - shuita
+    - llm-pricing
+about:
+  title: Shuita AI Relay
+  description: Independent comparison of AI API relay services (Claude, OpenAI, Gemini, DeepSeek) — 100-point benchmark scores, 7-day availability and TTFT, billing accuracy, hidden system-prompt detection, per-model pricing and monthly cost estimates. Read-only tools, no API key required.
+  icon: https://www.google.com/s2/favicons?domain=shuita.xyz&sz=64
+source:
+  project: https://github.com/gm365/shuita-ai-relay
+  commit: 874d97d9a6bd4606dcf333f035e34ececcf431f6
+  directory: mcp
